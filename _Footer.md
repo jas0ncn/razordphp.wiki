@@ -1,1 +1,1 @@
-Copyright &copy; 2016 ijason.cc.
+Copyright &copy; 2016 razord.ijason.cc.
