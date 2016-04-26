@@ -1,1 +1,1 @@
-Welcome to the razordphp wiki!
+文档已迁移至 Gitbook: [RazordPHP 中文文档](http://doc.razordphp.ijason.cc/)
